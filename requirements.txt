@@ -1,0 +1,12 @@
+# 锁定 numpy 1.23.5 以避免 fairseq / librosa / praat-parselmouth 的 np.float 等兼容问题
+numpy==1.23.5
+
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+httpx==0.27.0
+pydantic==2.7.4
+
+demucs==4.0.1
+rvc-python==0.1.5
+soundfile==0.12.1
